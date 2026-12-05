@@ -2,23 +2,15 @@ package md.impact.ecommerce.services;
 
 import md.impact.ecommerce.dtos.AuthResponse;
 import md.impact.ecommerce.dtos.LoginRequest;
-import md.impact.ecommerce.dtos.MeResponse;
-import md.impact.ecommerce.dtos.RefreshRequest;
 import md.impact.ecommerce.dtos.RegisterRequest;
-import md.impact.ecommerce.entities.RefreshToken;
 import md.impact.ecommerce.entities.Role;
 import md.impact.ecommerce.entities.User;
 import md.impact.ecommerce.exceptions.ApiException;
-import md.impact.ecommerce.repositories.RefreshTokenRepository;
-import md.impact.ecommerce.repositories.UserRepository;
 import md.impact.ecommerce.security.JwtService;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-
-import java.time.LocalDateTime;
-import java.util.UUID;
 
 @Service
 public class AuthService {
